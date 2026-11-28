@@ -69,6 +69,7 @@
           "**/*.rs",
           "**/Cargo.toml",
           "**/Cargo.lock",
+          ".config/nextest.toml",
           "crates/aster_yggdrasil_migration/**",
           "crates/aster_yggdrasil_model/**",
           "crates/aster_yggdrasil_render/**"
@@ -277,6 +278,7 @@
         "**/*.rs",
         "Cargo.toml",
         "Cargo.lock",
+        ".config/nextest.toml",
         "frontend-panel/package.json",
         "frontend-panel/src/types/api.generated.ts",
         "scripts/coverage-summary.mjs",
